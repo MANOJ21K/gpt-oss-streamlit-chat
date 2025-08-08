@@ -50,7 +50,7 @@ ollama pull gpt-oss:20b
 **Step 3: Setup Python Environment**
 ```bash
 # Clone or download the project files
-# Navigate to project directory
+git clone https://github.com/MANOJ21K/gpt-oss-streamlit-chat.git
 
 # With uv (faster)
 uv sync
